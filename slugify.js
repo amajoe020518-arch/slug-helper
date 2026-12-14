@@ -2,8 +2,8 @@ function slugify(text) {
   return text
     .toLowerCase()
     .trim()
-    .replace()
-    .replace()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
 }
 
 module.exports = { slugify };
